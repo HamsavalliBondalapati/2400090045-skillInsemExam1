@@ -1,0 +1,21 @@
+import React from "react";
+
+// Functional Component that receives 'name' as a prop
+function Welcome(props) {
+  return <h2>Welcome, {props.name}!</h2>;
+}
+
+// Main App Component
+function App() {
+  return (
+    <div>
+      {/* Rendering dynamically with different names */}
+      <Welcome name="Deepak" />
+      <Welcome name="Hamsavalli" />
+      <Welcome name="Ananya" />
+      <Welcome name="Ravi" />
+    </div>
+  );
+}
+
+export default App;
